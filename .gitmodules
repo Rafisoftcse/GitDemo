@@ -1,0 +1,15 @@
+[submodule "calculator-java"]
+	path = calculator-java
+	url = https://github.com/Rafisoftcse/Calculator-java-.git
+[submodule "food-ordering"]
+	path = food-ordering
+	url = https://github.com/Rafisoftcse/Food_ordering_-oop-.git
+[submodule "local-repo"]
+	path = local-repo
+	url = https://github.com/Rafisoftcse/LocalRepo.git
+[submodule "local-repo1"]
+	path = local-repo1
+	url = https://github.com/Rafisoftcse/LocalRepo1.git
+[submodule "portfolio"]
+	path = portfolio
+	url = https://github.com/Rafisoftcse/Protfolio.git
